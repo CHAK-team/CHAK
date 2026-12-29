@@ -1,29 +1,28 @@
-<header>
-Meme coin "Chak-Chak".
-  
-# CHAK-CHAK
-![256x256](https://github.com/user-attachments/assets/a76057e4-e557-4c7d-a9bf-ca1a6cdd442b)
+# CHAK-CHAK Family · CHAK
 
+![CHAK duck](256x256.png)
 
-</header>
+CHAK is a community meme token on TON for snowboarders, skiers and mountain lovers. We are exploring club perks with CHAK LAB. No discount, redemption rate or distribution is announced here.
 
+**Jetton master on TON mainnet**
 
-## Description of the Meme Coin "Chak-Chak":
+`EQBbDQ-NCaR4F8Urh3CsbMYoEGoHLJa409C-MthkQGA8roAF`
 
-"Chak-Chak" is a meme coin for those who love adrenaline, fresh mountain air, and the freedom of snow-covered slopes. Designed for the community of snowboarders, skiers, and everyone who can’t imagine life without mountain adventures.  
+Check the full address before interacting with a token named CHAK.
 
-Key values of the coin:  
-- Hype and fun: A meme coin with a bold personality and a recognizable logo.  
-- Perks for extreme sports lovers: Discounts on ski equipment and events.  
-- Community: A platform for like-minded people ready to conquer new heights.  
+[Explorer](https://tonviewer.com/EQBbDQ-NCaR4F8Urh3CsbMYoEGoHLJa409C-MthkQGA8roAF) · [Holders](https://tonviewer.com/EQBbDQ-NCaR4F8Urh3CsbMYoEGoHLJa409C-MthkQGA8roAF?section=holders) · [Community](https://t.me/chak_family)
 
-Join the "Chak-Chak" movement and show the world you know how to live life to the fullest!
+## Supply and control · 29 December 2026
 
-<footer>
+| Field | Observation |
+| --- | --- |
+| Supply | 100,000,000 CHAK, 9 decimals |
+| Minting | The administrator can issue more. No fixed cap in the displayed master source. |
+| Control | The administrator can replace metadata and transfer administration. |
+| Distribution | One address holds 99,994,000 CHAK. Six others hold 1,000 each. |
 
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
+## Документация
 
-</footer>
+[Разбор контракта и история выпуска](CONTRACT.md) · [White Paper 2.0 — проект](WHITEPAPER.ru.md)
+
+Выпущено 100 млн CHAK. Администратор сохраняет право выпуска. Условия клубной программы обсуждаются. Актуальные сведения проверяйте по адресу контракта выше.
