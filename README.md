@@ -2,7 +2,7 @@
 
 ![CHAK duck](256x256.png)
 
-CHAK is a community meme token on TON for snowboarders, skiers and mountain lovers. We are exploring club perks with CHAK LAB. No discount, redemption rate or distribution is announced here.
+CHAK is a community meme token on TON for snowboarders, skiers and mountain lovers. Our hybrid model combines meme culture with proposed CHAK LAB club perks. Exchange trading remains an open question. No discount, redemption rate or distribution is announced here.
 
 **Jetton master on TON mainnet**
 
@@ -23,6 +23,6 @@ Check the full address before interacting with a token named CHAK.
 
 ## Документация
 
-[Разбор контракта и история выпуска](CONTRACT.md) · [White Paper 2.0 — проект](WHITEPAPER.ru.md)
+[Разбор контракта и история выпуска](CONTRACT.md) · [White Paper 2.0 — гибридная модель и план на 2027 год](WHITEPAPER.ru.md)
 
-Выпущено 100 млн CHAK. Администратор сохраняет право выпуска. Условия клубной программы обсуждаются. Актуальные сведения проверяйте по адресу контракта выше.
+Выпущено 100 млн CHAK. Администратор сохраняет право выпуска. Выбрана гибридная модель. Распределение резервов и условия клубной программы обсуждаются. Актуальные сведения проверяйте по адресу контракта выше.
